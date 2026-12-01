@@ -52,6 +52,7 @@ Private reference library for building high-end web experiences, AI-assisted pro
 - Arena Skill — multi-agent solution tournament with critique, revision, and rubric-based selection
 - Microsoft Webwright — terminal-driven Playwright browser agent and coding-agent plugin (not an MCP server)
 - Article Writing Skills — article ideation, structure, research-aware writing, and editing workflows
+- Claude-BugHunter
 
 ### Ideation / Innovation Skills
 - Brainstorming — escape convergent thinking and expand seed ideas
