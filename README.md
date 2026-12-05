@@ -38,6 +38,9 @@ Private reference library for building high-end web experiences, AI-assisted pro
 - THREEUI / ThreeUI
 - Icons8
 
+### Data Visualization
+- Apache ECharts
+
 ### Research / Agent Skills
 - Agent Reach — internet capability router and multi-source research
 - Agent Skill — reusable skill structure and authoring reference
@@ -54,6 +57,18 @@ Private reference library for building high-end web experiences, AI-assisted pro
 - Article Writing Skills — article ideation, structure, research-aware writing, and editing workflows
 - CLI Anything
 - Claude-BugHunter
+- Hallmark AI Skill
+- Superpowers
+
+### Agent Platforms / Simulation
+- agent-desktop
+- MiroFish
+- OpenMausBot
+
+### Security / Auditing
+- Cloudflare Security Audit
+- Sherlock V2
+- Strix
 
 ### Ideation / Innovation Skills
 - Brainstorming — escape convergent thinking and expand seed ideas
